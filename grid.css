@@ -1,0 +1,28 @@
+.grid-container{
+  display: grid;
+  margin: auto;
+  grid-template-columns: 1fr 1fr 1fr; 
+  /* grid-template-rows: 400px 1fr 1fr; */
+
+      /* this is the easier one */
+  /* grid-template-columns: repeat(4, 1fr); */
+
+
+  gap: 20px; 
+  width: 800px;
+
+}
+
+.grid-item {
+  background-color: blue;
+  font-size: 30px;
+  padding: 20px;
+}
+
+.one {
+  grid-column: 1 / span 3;
+  grid-row: 1 / span 2;
+  display: grid;
+  justify-content: center;
+  align-items: center;
+}

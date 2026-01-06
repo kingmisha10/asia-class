@@ -1,0 +1,149 @@
+
+/* body { 
+  display: flex;
+  min-height: 800px;
+  most elements have a display of block or inline per default
+  border: 8px solid black;
+  } */
+
+/* how to center a div */
+
+  /* To position your element along the main axis you need the JUSTIFY-CONTENT property */
+  /* justify-content: center; */
+
+  /* Use the ALIGN-ITEMS property to control the alignment along the cross axis  */
+  /* align-items: center; */
+
+  /* Jusify-content & Align-items have more (3) complex value
+  1. space-between - will distribute the element evenly from left to right (The first and last elment will touch the edge of the layout
+  2. space-around - it works just like space-between but here the first and the last elment dont touch the egde
+  3. space-evenly - it gives even distributed space around the each element (MORE EFFECTIVE THAN SPACE AROUND)*/
+
+  /* justify-content: flex-start; */
+    /* justify-content: center; */
+
+/* FLEX DIRECTION - it control the main-axis (it's default value is row = move from left to right)
+  2. Row-reverse - making it move from right to left
+  3. column - making it move from top to bottom (NOTE: when we want to move the element to the center we use ALIGN-ITEM: center;*/
+
+  /* flex-direction: column;
+    align-items: center; */
+    /* align-items: center; */
+
+  /* NOTE Flex-direction controls the direction of the main axis, which influences other flexbox properties */
+
+  /* MORE FLEX-BOX PROPERTIES */
+
+/* 1. gap - this add gap to the each element ( no need for margin ) */
+  /* gap: 20px;  */
+
+  /* 2 flex-wrap - it can make your website responsive ( wrap or nowrap) */
+  /* flex-wrap: wrap; */
+
+  /* 3 align-content - to control the aligment of all the lines together (default value of space-around)*/
+  /* align-content: center; */
+
+
+  /* how to make our element grow and shrink responsively */
+
+  /* gap: 10px; */
+
+  /* NOTE - the flex-shrink is applied on the flex item not on the flex container */
+
+
+/* We can give a seperate flex-shrink to the element */
+
+/* #box-1 { */
+  /* flex-shrink: 0; */
+  /* this result in the box-1 not shrinking when the others shrink */
+
+  /* flex-grow: 1; */
+  /* this result in the box-1 growing when the others dont */
+  /* }*/
+
+/* .box { */
+  /* flex-shrink it has a default of 1, it makes on element responsive to the size of the page */
+
+  /* flex-shrink: 1;  */
+  
+
+  /* if we dont want to use flex-shrink, we use flex-grow MEANS the element will grow as the page increases (NOTE - the default value is 0*/
+
+  /* flex-grow: 0; */
+
+  /* NOTE - the value change be higher just that the element with the higher value will be faster than the other */
+
+  /* We set a max-width for the flex-glow when it reaches the value given it cant grow pass that value */
+
+  
+
+  /* height: 100px;
+  width: 100px;
+  background-color: blue;
+  font-size: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center; */
+
+  /* we can also set a min-width for the flex-shrink when it reaches the value given it can shrink pass that value */
+  /* flex-shrink: 1; */
+  /* NOTE when we shrink our elemnets pass the min-width it will cause am over-flow which isnt good */
+  /* min-width: 100px; */
+
+
+/* } */
+
+  /* NOTE when we shrink our elemnets pass the min-width it will cause am over-flow which isnt good */
+
+  /* TO AVOID THIS we use @media(max-width: ;) with flex-wrap: wrap; we make the elements to move to the next line avoiding over-flowing */
+  /* @media(max-width: 575px) {
+    body {
+      flex-wrap: wrap;
+    }
+  } */
+
+  /* SUMMARY */
+  /* 
+  1.justify-content = main-axis Alignment
+  2.align-items = cross-axis Alignment
+  3.flex-wrap = Responsive line  breaks
+  4.flex-shrink = Allow getting smaller
+  5.flex-grow = Allow getting bigger
+  6.min-width & max-width = limit flex-grow & shrink
+  */
+
+  * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.flex-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  gap: 20px;
+}
+
+.flex-item {
+  font-size: 20px;
+}
+
+.flex-one {
+  background-color: aqua;
+}
+
+.flex-two {
+  background-color: brown;
+}
+
+.flex-three {
+  background-color: blue;
+}
+
+.header h1 {
+  font-size: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

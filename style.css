@@ -1,0 +1,158 @@
+* {
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  text-decoration: none;
+}
+body {
+  background-image: url("picture/download\ \(2\).jpg");
+  background-size: cover;
+}
+
+.div-one {
+  font-size: 50px;
+  font-weight: bold;
+  margin-left: 30px;
+  color: rgb(179, 131, 11);
+  
+}
+
+.emoji {
+  font-size: 40px;
+  display: inline-block;
+  animation: upDown 1s infinite ease-in-out;
+}
+
+@keyframes upDown {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-30px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+.div-two {
+  font-size: 50px;
+  color:  rgb(179, 131, 11);
+  padding-top: 10px;
+  text-align: center;
+}
+
+.btn {
+  font-size: 30px;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 30px;
+  width: 300px;
+  margin-left: 520px;
+  animation: pointdown 1000ms infinite ease-in-out;
+}
+
+.btn a {
+  color: rgb(179, 131, 11); 
+}
+
+.btn:hover {
+    background-color:rgb(179, 131, 11);
+    color: blue;
+}
+
+.btn a:hover {
+  color: blue;
+}
+
+@keyframes pointdown {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY( -5px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .div-one {
+    font-size: 30px;
+    font-weight: bold;
+  }
+
+  .emoji {
+    font-size: 25px;
+  }
+
+  .div-two {
+    font-size: 35px;
+    font-weight: bold;
+  }
+
+  .btn {
+    font-size: 20px;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 30px;
+  width: 150px;
+  height: 30px;
+  margin-left: 155px;
+  margin-top: 50px;
+  }
+}
+
+@media (max-width: 480px) {
+  .div-one {
+    font-size: 30px;
+    font-weight: bold;
+  }
+
+  .emoji {
+    font-size: 25px;
+  }
+
+  .div-two {
+    font-size: 35px;
+    font-weight: bold;
+  }
+
+  .btn {
+    font-size: 20px;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 30px;
+  width: 150px;
+  height: 30px;
+  margin-left: 155px;
+  margin-top: 50px;
+  }
+}
+
+/* .title span:after {
+  content: 'Wed Developer';
+  animation: word 2s infinite;
+}
+
+@keyframes word {
+  0%, 33% {
+    content: 'Wed Developer';
+    color: aqua;
+  }
+
+  34%, 66% {
+    content: 'Keyboardist';
+    color: brown;
+  }
+
+  67%, 100% {
+    content: 'Footballer';
+    color: blue;
+  }
+} */

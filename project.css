@@ -1,0 +1,199 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+/* we use :root to declare variable that we use overtime
+    :root makes it easier for us to call variables when we need them (It isnt a most but it is best practise)*/
+:root {
+  /* colors */
+  --primary-color: #4a96e0;
+  --secondary-color: #4ec4ce;
+  --text-color-white: #cccccc;
+  --text-color-dark: #1e1e1e;
+
+  /* Font-size */
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-base: 1rem;
+  --fs-md: 1.15rem;
+  --fs-lg: 1.25rem;
+  --fs-xl: 1.5rem;
+  --fs-3xl: 2.5rem;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* style for the all nav logo and li */
+.navigation {
+  /* background-color: red; */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 0;
+}
+
+.logo {
+  /* we can use the color since we have already store it in the :root it is now a variable */
+  color: var(--primary-color);
+  /* font-size in rem */
+  font-size: 1.5rem;
+  font-weight: 900;
+}
+
+/* style for the nav li */
+.nav-link ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.nav-link ul a {
+  text-decoration: none;
+  color: var(--text-color-dark);
+  font-weight: 500;
+}
+
+.nav-link ul a:hover {
+  color: #4ec4ce;
+}
+
+.home--area {
+  background: linear-gradient(120deg, #4facfe, #43e97b);
+}
+
+.home--section {
+  /* linear-gradient can be used to change color from(right to left (90deg) ,(180deg) bottom to top and soon) in highlinement */
+  /* background: linear-gradient(); */
+  display: flex;
+  height: 400px;
+  /* the flex-direction changes from row to column */
+  flex-direction: column;
+  /* justify and align keeps the text to the center */
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  /* padding keeping since around the text */
+  padding: 50px;
+}
+
+.link {
+  border: none;
+  border-radius: 40px;
+  background-color: white;
+  padding: 15px 30px;
+  text-decoration: none;
+  color: #4ec4ce;
+  font-size: 15px;
+  font-weight: 900;
+}
+
+
+
+.about--section {
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 50px;
+}
+
+.page {
+  font-size: 30px;
+  font-weight: 1000;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  color: rgba(0, 0, 0, 0.856);
+}
+
+.about--section p {
+  font-size: 15px;
+}
+
+.welcome {
+  font-size: var(--fs-3xl);
+  color: white;
+}
+
+.home--section p {
+  font-size: 20px;
+  color: white;
+  text-align: center;
+}
+
+#features {
+  background-color: var(--text-color-white);
+  padding: 50px 0;
+}
+
+.features--section h2 {
+  display: flex;
+  align-items: center;
+  padding-bottom: 30px;
+}
+
+
+.features--section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+  padding: 40px;
+}
+
+.feature--grid {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.feature--card {
+    background: #fff;
+    padding: 50px;
+    text-align: center;
+    border-radius: 10px;
+    min-width: 200px;
+    max-width: 400px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.feature--card h4 {
+  margin-bottom: 15px;
+}
+
+.card-one h4 {
+  color: #4a96e0;
+}
+
+.card-two h4 {
+  color: #4ec4ce;
+}
+
+.card-three h4 {
+  color: #43e97b;
+}
+
+
+footer {
+      background-color: black;
+      text-align: center;
+      padding: 20px;
+      border-bottom: 1px solid #e5e5e5;
+      font-size: 14px;
+      color: white;
+      margin-top: 20px;
+}
+
+
+
+
+
+
